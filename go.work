@@ -1,0 +1,7 @@
+go 1.23.12
+
+use (
+	./lib/go/lmp
+	./lib/go/liblmp
+	./src/gibson
+)
