@@ -2,3 +2,4 @@ build/
 go.work.sum
 *.dSYM/
 .DS_Store
+.idea/
